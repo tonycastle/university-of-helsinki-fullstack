@@ -1,0 +1,28 @@
+# Dependencies (for every exercise app)
+node_modules/
+
+# Generated build output, caches and test coverage
+dist/
+build/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Local configuration and secrets; keep example templates trackable
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.sample
+!.env.template
+*.local
+
+# Logs
+*.log
+
+# Operating-system and temporary editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
