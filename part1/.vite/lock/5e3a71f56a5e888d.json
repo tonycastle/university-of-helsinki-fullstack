@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "/Users/tony/Documents/dev_training/university-of-helsinki/part1",
+  "configFile": null,
+  "mode": "development",
+  "pid": 10311,
+  "startTime": "darwin:Tue Dec 15 12:25:50 2026",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
